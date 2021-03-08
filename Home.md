@@ -1,1 +1,3 @@
-Bem vindo a empresa A entrega! é um empresa que faz as ligações entre motoboys e entregas de diversas coisas basta alguém precisar de uma entrega basta nos solicitar que estaremos lá para entregar. Nosso app consegue agregar em muitas cidades pequenas devido a baixa demandas de grandes aplicativos. O app faz diversas entrega, desde comidas até aquela chave que esqueceu na casa do amigo. Todos motoboys são devidamente cadastrados para que não haja problemas.
+Seja Bem vindo a empresa A entrega! Somos uma empresa que faz entregas delivery em varias cidades.
+
+Integrantes da empresa: Yann Santos Rocha e Thiago José Barella.
