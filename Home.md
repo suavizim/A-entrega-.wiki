@@ -2,9 +2,8 @@ Seja Bem vindo a empresa A entrega! Somos uma empresa que faz entregas delivery 
 
 Integrantes da empresa: 
 
-***
 
-Yann Santos Rocha
+## Yann Santos Rocha
 ***
 
 Sou um desenvolvedor freelancer apaixonado pela arte de programar, atualmente estou 
@@ -15,4 +14,7 @@ pode ser de grande valia para o projeto, equipe e empresa.
 
 
 ***
-Thiago José Barella.
+## Thiago José Barella.
+
+
+***
