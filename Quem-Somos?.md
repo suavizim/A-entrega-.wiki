@@ -1,4 +1,4 @@
- ### Quem Somos?
+## Quem Somos?
 ***
 A Entrega! é uma empresa que faz as ligações entre entregadores e entregas de diversas coisas, se precisar de uma entrega basta solicitar no aplicativo que estaremos lá para entregar. Nosso app consegue agregar em muitas cidades pequenas devido a baixa demanda de grandes aplicativos. O app faz diversas entregas, desde comidas até aquela chave que esqueceu na casa do amigo. Todos motoboys são devidamente cadastrados para que não haja nenhum problema.
 
